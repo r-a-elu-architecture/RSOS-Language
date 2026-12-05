@@ -1,0 +1,5 @@
+# Keep the repository's line endings in every checkout, Windows included, so built files stay byte-identical (0.6.1).
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.ots binary

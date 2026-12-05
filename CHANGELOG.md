@@ -2,7 +2,16 @@
 
 ## Unreleased
 
-## 0.6.0 (staged 4 Dec 2026; not released)
+## 0.6.1 (5 Dec 2026)
+
+- Same code as 0.6.0. The 0.6.0 wheel on PyPI was built from a Windows checkout, so its files carry Windows line endings
+  (CRLF) and are not byte-identical to this repository; `rsoslang/core/letter.py` in it hashes to `b29c5670…` instead of
+  `f43a2446…`. 0.6.1 is built with the repository's line endings, so the installed `letter.py` is byte-identical to the
+  sealed file again. 0.6.0 is yanked on PyPI.
+- `.gitattributes` keeps LF line endings in every checkout, so a build from Windows gives the same bytes.
+- `CITATION.cff`: the top-level DOI is the concept DOI (all versions); 10.5281/zenodo.24401943 is labelled as 0.5.0, as it is.
+
+## 0.6.0 (5 Dec 2026)
 
 - **LETTER, LIBRARY, LAND in Core** (`rsoslang.core.letter`, byte-for-byte from the private tree, sha256
   f43a244628b7841e…): every value is a letter at its own address (book, place, time, writer); a value lands only as a
