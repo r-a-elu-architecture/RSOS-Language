@@ -44,7 +44,7 @@ JSONLD = """
 {"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"RSOS Core and RSOS Language",
 "description":"Exact shared state for AI agents: a specification, JSON IR, deterministic runtime and MCP server.",
 "codeRepository":"https://github.com/r-a-elu-architecture/RSOS-Language","programmingLanguage":"Python",
-"license":"https://www.apache.org/licenses/LICENSE-2.0","version":"0.5.0","identifier":"https://doi.org/10.5281/zenodo.24401943",
+"license":"https://www.apache.org/licenses/LICENSE-2.0","version":"0.6.0","identifier":"https://doi.org/10.5281/zenodo.24401943",
 "author":{"@type":"Person","name":"R. A. Elu","identifier":"https://orcid.org/0009-0000-1456-2467"}}
 </script>"""
 

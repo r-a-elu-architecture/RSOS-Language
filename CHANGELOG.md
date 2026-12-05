@@ -2,6 +2,23 @@
 
 ## Unreleased
 
+## 0.6.0 (staged 4 Dec 2026; not released)
+
+- **LETTER, LIBRARY, LAND in Core** (`rsoslang.core.letter`, byte-for-byte from the private tree, sha256
+  f43a244628b7841e…): every value is a letter at its own address (book, place, time, writer); a value lands only as a
+  letter at an address the receiver holds and admits. Format: `spec/core/LETTER.md` §1. 5 tests.
+- **SIGNAL** (`rsoslang.core.signal`, U89): SHA-256 over a letter's canonical address and bytes; `check`, `colour`.
+  3 tests.
+- **BOOK, LIGHT, LOCATE and the 12 REPLAY-OP operators** (`rsoslang.core.replay`): find which structural operator acted
+  on a host, where and with what, by replaying the host from its own snapshot. The 12 operators are bound to existing
+  statements (TRANSPLANT, WRAP, FUSE, TRANSFER, OVERLAY, SELECT, ENTER, COMPRESS, PIERCE, BEAM, COLOUR, REHOST); no
+  grammar change. Reference host `TierHost`. Per operator on two generated hosts: 60/60 found exactly or as an exactly
+  equivalent cause, 0/60 with the observation's order shuffled, 1.0–4.4 replays per case vs 72–5,184 for search.
+  28 tests. Sealed results these implement: UNIVERSE-121 (three hosts, ≥ 2,769× / ≥ 3,000× fewer replays than search).
+  One correction to the sealed reader: `contain` solved against the tier's own G (identical results on the sealed
+  ledger; 41/60 → 60/60 on a generated host that carries G, seed 2026).
+- Tests: 163 passed, 17 skipped (0.5.0: 127 passed, 17 skipped).
+
 ## 0.5.0 (20 Nov 2026)
 
 - **Provenance.** Fingerprints of the private research corpus (SHA-256 of its private file list; they reveal nothing
