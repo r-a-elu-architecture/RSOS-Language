@@ -1,0 +1,14 @@
+LANGUAGE RSOS 0.2
+WORLD support
+HOST agents KIND software CHANNELS visual
+USE HOST agents
+OBJECT router KIND module
+OBJECT billing KIND module
+OBJECT tickets KIND dataset
+PART router.rules KIND module
+PROPERTY router.threshold = 0.7
+RELATION router sends billing
+SNAPSHOT router BEFORE 100 AFTER 100
+TEST router METRIC accuracy IN tickets SEEDS 20
+COMPARE router AGAINST billing METRIC accuracy
+SIGNAL router CHECK hash COLOR green
