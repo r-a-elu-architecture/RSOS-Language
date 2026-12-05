@@ -109,7 +109,7 @@ Code under Apache 2.0, text under CC BY 4.0.</p>
 
 
 def nav_for(current: str) -> str:
-    out = []
+    out = ['<a href="start.html">Start</a>']
     for f, label, _, _ in PAGES:
         if label is None:
             continue
