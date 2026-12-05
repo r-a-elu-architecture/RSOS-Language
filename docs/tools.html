@@ -28,11 +28,7 @@
 <style>.refnav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}.refnav a{padding:6px 12px;border:1px solid var(--rule);border-radius:999px;text-decoration:none;font-size:14px}.refnav a[aria-current]{background:#0e2233;color:#fff;border-color:#0e2233}pre.cmd{background:#0e2233;color:#e8f0f6;padding:12px 14px;border-radius:8px;overflow-x:auto;font-size:13.5px}pre.out{background:#e2f2ec;color:#0e2233;padding:10px 14px;border-radius:8px;overflow-x:auto;font-size:13px}table.ref{width:100%;border-collapse:collapse;font-size:14px}table.ref td,table.ref th{border-top:1px solid var(--rule);padding:7px 6px;text-align:left;vertical-align:top}table.ref code{font-size:13px}.fam{margin-top:30px}.layer{margin-top:44px;padding-top:18px;border-top:3px solid var(--rule)}article.spec{border:1px solid var(--rule);border-radius:10px;padding:14px 18px;margin:16px 0;background:#fff}article.spec h3{margin:0 0 6px;font-size:16px}article.spec h3 code{font-size:15px}article.spec dl{display:grid;grid-template-columns:minmax(150px,240px) 1fr;gap:6px 18px;margin:8px 0 0}article.spec dt{font-weight:600;font-size:14px}article.spec dd{margin:0;font-size:14.5px}article.spec ol{margin:0;padding-left:18px}@media(max-width:700px){article.spec dl{grid-template-columns:1fr}}ol.toc{columns:2;font-size:15px}</style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="family" role="navigation" aria-label="RSOS family"><div class="wrap">
-<b>RSOS</b>
-<a class="here" href="index.html">Core and Language</a>
-<a href="https://r-a-elu-architecture.github.io/RSOS-Multimodal-Cue-Framework/">Multimodal Cue Framework</a>
-</div></div>
+<div class="family" role="navigation" aria-label="RSOS family"><div class="wrap"><b>RSOS</b><a href="https://r-a-elu-architecture.github.io/rsos-one-seed/">The Seed</a><a class="here" href="index.html">RSOS Language</a><a href="https://r-a-elu-architecture.github.io/srcx5/">SRC-X.5</a></div></div>
 <div class="wrap">
 <header class="top">
 <a class="mark" href="index.html"><span class="dot" aria-hidden="true"></span>RSOS</a>
@@ -104,17 +100,9 @@ support_agent.rsl: 1 errors, 1 warnings, 11 operations</pre></section>
  &quot;…&quot;: &quot;12 operations in all&quot;
 }
 sha256 ebefcbbd5c4479b98df20c077efbc61bd63483882833371dfdc0ecb20b0aad69</pre></section>
-<section><h2>statements and register</h2><pre class="cmd">$ rsoslang statements</pre><pre class="out">LANGUAGE     header   U49,U79,U80            LANGUAGE RSOS 0.2
-WORLD        declare                         WORLD lab
-HOST         declare  U18,U20                HOST person KIND human CHANNELS visual, auditory, kinesthetic STATES eagle, owl
-PROFILE      declare                         PROFILE owner
-USE          context                         USE HOST person | USE STATE eagle | USE PROFILE owner (sets the context for what follows)
-OBJECT       declare  U16,U70                OBJECT couch KIND furniture IN eagle REPRESENTS langgraph
-PLACE        declare  U16,U23                PLACE painting_b X 1.5 Y 0 ROT 0 | PLACE spell_corrector NEAR classify
-PART         declare  U45                    PART car.seat KIND module
-…</pre><pre class="cmd">$ rsoslang register</pre><pre class="out">…
+<section><h2>statements and register</h2><pre class="cmd">$ rsoslang statements | wc -l</pre><pre class="out">109</pre><pre class="cmd">$ rsoslang register</pre><pre class="out">…
 covered 108 / 108 register rows</pre><p class="muted small">All statements with signatures: <a href="language.html">Language</a>.</p></section>
-<section><h2>session</h2><pre class="cmd">$ rsoslang session examples/healing.rsl</pre><pre class="out">RuntimeError: a session for a person needs governance (T1): cue framework not found</pre><p class="muted small">A session for a person is compiled only with the Cue Framework's governance present (set <code>RSOS_CUE_FRAMEWORK</code>).</p></section>
+<section><h2>session</h2><pre class="cmd">$ rsoslang session docs/examples/support_agent.rsl</pre><pre class="out">RuntimeError: a session for a person needs governance (T1): cue framework not found</pre><p class="muted small">A session for a person is compiled only with the Cue Framework's governance present (set <code>RSOS_CUE_FRAMEWORK</code>).</p></section>
 <section><h2>MCP tools</h2><div class="tw"><table class="ref"><thead><tr><th>Tool</th><th>Arguments</th><th>What it does</th><th>Group</th></tr></thead><tbody>
 <tr><td><code>rsos_state_new</code></td><td><code>state_json</code></td><td>Start a shared state (JSON object of dotted keys to values). Returns its id and green dot.</td><td>state</td></tr>
 <tr><td><code>rsos_state_prompt</code></td><td><code>state_id, requests_json</code></td><td>One prompt for a whole task: give a JSON list of change requests; send the returned system and user text to any model; pass its reply to rsos_state_apply. One call instead of one per step.</td><td>state</td></tr>
@@ -136,7 +124,7 @@ Code under Apache 2.0, text under CC BY 4.0.</p>
 <div><p><a href="https://github.com/r-a-elu-architecture/RSOS-Language">Source on GitHub</a></p><p><a href="https://github.com/r-a-elu-architecture/RSOS-Language/blob/main/spec/core/STATE_OPS.md">Core specification</a></p>
 <p><a href="https://doi.org/10.5281/zenodo.24401943">Software DOI</a></p><p><a href="https://github.com/r-a-elu-architecture/RSOS-Language/blob/main/RESPONSIBLE_USE.md">Responsible use</a></p>
 <p><a href="https://github.com/r-a-elu-architecture/RSOS-Language/blob/main/SECURITY.md">Security</a></p></div>
-<div><p><a href="try.html">The RSOS language: editor and keyboard</a></p><p><a href="symbolic.html">Symbolic statements</a></p><p><a href="origins.html">Origins of the operations</a></p>
+<div><p><a href="try.html">The RSOS language: editor and keyboard</a></p><p><a href="symbolic.html">Symbolic statements</a></p><p><a href="https://r-a-elu-architecture.github.io/RSOS-Multimodal-Cue-Framework/">Multimodal Cue Framework</a></p><p><a href="origins.html">Origins of the operations</a></p>
 <p><a href="programme.html">Research programme</a></p><p><a href="family.html">The RSOS family</a></p></div>
 </div></footer>
 </body>

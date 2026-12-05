@@ -29,11 +29,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="family" role="navigation" aria-label="RSOS family"><div class="wrap">
-<b>RSOS</b>
-<a class="here" href="index.html">Core and Language</a>
-<a href="https://r-a-elu-architecture.github.io/RSOS-Multimodal-Cue-Framework/">Multimodal Cue Framework</a>
-</div></div>
+<div class="family" role="navigation" aria-label="RSOS family"><div class="wrap"><b>RSOS</b><a href="https://r-a-elu-architecture.github.io/rsos-one-seed/">The Seed</a><a class="here" href="index.html">RSOS Language</a><a href="https://r-a-elu-architecture.github.io/srcx5/">SRC-X.5</a></div></div>
 <div class="wrap">
 <header class="top">
 <a class="mark" href="index.html"><span class="dot" aria-hidden="true"></span>RSOS</a>
@@ -46,6 +42,7 @@
 <h1>Every pre-registered test, failures included.</h1>
 <p class="lead">Each experiment was pre-registered and committed before it ran. Every message and model call is
 recorded, and each results file carries a hash. On real hosts: 76 predictions, 50 passed and 26 failed. Results from four model families are archived at <a href="https://doi.org/10.5281/zenodo.24358277">doi:10.5281/zenodo.24358277</a>. Paper: <a href="https://doi.org/10.5281/zenodo.24555298">doi:10.5281/zenodo.24555298</a>. Every RSOS claim across all releases, with number, baseline and caveat: <a href="https://github.com/r-a-elu-architecture/rsos-one-seed/blob/main/CLAIMS.md">CLAIMS.md</a>.</p>
+<p class="muted small">Experiment names on this page (A1–A9, SC1, SC2) are RSOS Language's own. The agent decision layer's A1 (AgentDojo, 0 of 1,174) is a different study, in the <a href="https://r-a-elu-architecture.github.io/rsos-one-seed/">RSOS One Seed</a> release.</p>
 <p class="muted small">Host for A1–A5: planner → worker → checker, all <code>claude-haiku-5-5</code>, 14 change
 requests on a 30-line shared state, 3 injected drifts per task. Channel tokens use a regex count; every compactness
 pass also holds in BPE tokens (o200k). Source of every number: whitepaper v2 §7–§9, the A3c, A4 and A5 reports, and the files in
@@ -390,7 +387,7 @@ about 15× slower on CPU.</p>
 </div></section>
 
 <section id="a3b"><div class="wrap">
-<h2>A3b: The hologram palace</h2>
+<h2>A3b: A protocol designed by the model in one call, against a hand-built control (arm &ldquo;hologram palace&rdquo;)</h2>
 <p class="intro">The White Dragon designed a compact protocol in one call, with its own predicted size (H-dragon).
 A hand-built control used the anchor protocol's formats plus the green dot (H-copy). 16 tasks per arm, 1,374 new
 calls; palace, D and E were reused from A3 after all 48 of their runs replayed with 0 mismatches.
@@ -439,7 +436,7 @@ palace's repair costs 0.9% of E's. The anchor protocol stays right only because 
 </div></section>
 
 <section id="a2"><div class="wrap">
-<h2>A2: The knowing White Dragon redesigns a weak host</h2>
+<h2>A2: Redesigning a weak workflow from its parts and a cross-domain library (the &ldquo;White Dragon&rdquo; engine)</h2>
 <p class="intro">Host: A1's summaries-plus-retrieval workflow, 5.83 wrong lines per task. Given only its parts,
 weaknesses and a cross-domain library, the engine landed four changes in order. The first was a memory journal with
 per-line check and restore, drawn from DNA mismatch repair and ledger reconciliation. 6 tasks per stage, 5,687 calls.
@@ -457,7 +454,7 @@ heal on its own, from other domains, and placed it first.</p>
 </div></section>
 
 <section id="a1"><div class="wrap">
-<h2>A1: Palace against three strong baselines</h2>
+<h2>A1: The spatial protocol (&ldquo;palace&rdquo;) against three strong baselines</h2>
 <p class="intro">8 tasks per arm, 1,522 calls. <span class="muted">sha256 <code>d224abbf…</code></span></p>
 <div class="tw"><table>
 <thead><tr><th scope="col"></th><th scope="col" class="n">Palace</th><th scope="col" class="n">JSON full state</th><th scope="col" class="n">Structured output</th><th scope="col" class="n">Summaries + retrieval</th></tr></thead>
@@ -543,7 +540,7 @@ Code under Apache 2.0, text under CC BY 4.0.</p>
 <div><p><a href="https://github.com/r-a-elu-architecture/RSOS-Language">Source on GitHub</a></p><p><a href="https://github.com/r-a-elu-architecture/RSOS-Language/blob/main/spec/core/STATE_OPS.md">Core specification</a></p>
 <p><a href="https://doi.org/10.5281/zenodo.24401943">Software DOI</a></p><p><a href="https://github.com/r-a-elu-architecture/RSOS-Language/blob/main/RESPONSIBLE_USE.md">Responsible use</a></p>
 <p><a href="https://github.com/r-a-elu-architecture/RSOS-Language/blob/main/SECURITY.md">Security</a></p></div>
-<div><p><a href="try.html">The RSOS language: editor and keyboard</a></p><p><a href="symbolic.html">Symbolic statements</a></p><p><a href="origins.html">Origins of the operations</a></p>
+<div><p><a href="try.html">The RSOS language: editor and keyboard</a></p><p><a href="symbolic.html">Symbolic statements</a></p><p><a href="https://r-a-elu-architecture.github.io/RSOS-Multimodal-Cue-Framework/">Multimodal Cue Framework</a></p><p><a href="origins.html">Origins of the operations</a></p>
 <p><a href="programme.html">Research programme</a></p><p><a href="family.html">The RSOS family</a></p></div>
 </div></footer>
 </body>

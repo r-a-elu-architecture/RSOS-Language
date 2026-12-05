@@ -36,11 +36,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="family" role="navigation" aria-label="RSOS family"><div class="wrap">
-<b>RSOS</b>
-<a class="here" href="index.html">Core and Language</a>
-<a href="https://r-a-elu-architecture.github.io/RSOS-Multimodal-Cue-Framework/">Multimodal Cue Framework</a>
-</div></div>
+<div class="family" role="navigation" aria-label="RSOS family"><div class="wrap"><b>RSOS</b><a href="https://r-a-elu-architecture.github.io/rsos-one-seed/">The Seed</a><a class="here" href="index.html">RSOS Language</a><a href="https://r-a-elu-architecture.github.io/srcx5/">SRC-X.5</a></div></div>
 <div class="wrap">
 <header class="top">
 <a class="mark" href="index.html"><span class="dot" aria-hidden="true"></span>RSOS</a>
@@ -55,7 +51,7 @@
 <h1>Shared state for AI agents, exact by construction.</h1>
 <p class="lead">The model names what should change. A deterministic runtime computes every value, checks every
 agent's copy and repairs drift without a model call. The planner never sees a state value.</p>
-<a class="cta" href="core.html">Read the Core specification</a><a class="cta quiet" href="https://github.com/r-a-elu-architecture/RSOS-Language/tree/main/bench">Score your agents on StateBench</a>
+<p class="muted small" style="margin:.2rem 0 1rem">New in 0.6.1 (5 Dec 2026): landing, signals and replay in Core. <a href="operators.html">Reference</a> · <a href="start.html">Start in five minutes</a></p><a class="cta" href="core.html">Read the Core specification</a><a class="cta quiet" href="https://github.com/r-a-elu-architecture/RSOS-Language/tree/main/bench">Score your agents on StateBench</a>
 <div class="measured" aria-label="What was measured">
 <div><b>318 / 320</b><span>tasks exact across six models from Anthropic, Google, Mistral and OpenAI; the 2 misses were refused steps, none silent</span></div>
 <div><b>4 hits</b><span>named failure points and properties predicted in public before the run; every miss published beside them</span></div>
@@ -172,7 +168,7 @@ Use it as a library, or add it to any MCP client (Claude Code, Cursor and others
 <a class="cta quiet" href="https://github.com/r-a-elu-architecture/RSOS-Language/blob/main/STATE.md">State Runtime guide</a><a class="cta quiet" href="https://github.com/r-a-elu-architecture/RSOS-Language/blob/main/REPLICATE.md">Reproduce the results</a>
 </div>
 <pre aria-label="Install and use"><code><span class="c"># install</span>
-pip install rsoslang              <span class="c"># 0.4.0: Core 1.0</span>
+pip install rsoslang              <span class="c"># 0.6.1: Core 1.0 and Core 0.6</span>
 claude mcp add rsos -- rsoslang mcp
 
 <span class="c"># use</span>
@@ -208,7 +204,7 @@ Code under Apache 2.0, text under CC BY 4.0.</p>
 <div><p><a href="https://github.com/r-a-elu-architecture/RSOS-Language">Source on GitHub</a></p><p><a href="https://github.com/r-a-elu-architecture/RSOS-Language/blob/main/spec/core/STATE_OPS.md">Core specification</a></p>
 <p><a href="https://doi.org/10.5281/zenodo.24401943">Software DOI</a></p><p><a href="https://github.com/r-a-elu-architecture/RSOS-Language/blob/main/RESPONSIBLE_USE.md">Responsible use</a></p>
 <p><a href="https://github.com/r-a-elu-architecture/RSOS-Language/blob/main/SECURITY.md">Security</a></p></div>
-<div><p><a href="try.html">The RSOS language: editor and keyboard</a></p><p><a href="symbolic.html">Symbolic statements</a></p><p><a href="origins.html">Origins of the operations</a></p>
+<div><p><a href="try.html">The RSOS language: editor and keyboard</a></p><p><a href="symbolic.html">Symbolic statements</a></p><p><a href="https://r-a-elu-architecture.github.io/RSOS-Multimodal-Cue-Framework/">Multimodal Cue Framework</a></p><p><a href="origins.html">Origins of the operations</a></p>
 <p><a href="programme.html">Research programme</a></p><p><a href="family.html">The RSOS family</a></p></div>
 </div></footer>
 </body>
